@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- <img src="https://avatars.githubusercontent.com/u/311816651?v=4" height="14"/> [HumanPen](https://github.com/humanpen/humanpen-mcp) - Document-level AI rewriting for `.docx`/`.pptx` (whole file, selected passages, or Turnitin/iThenticate-flagged text) while preserving formatting, tables, images, citations, and formulas. Install: `npx -y humanpen-mcp` with `HUMANPEN_API_KEY`.
 
 
 <br />
